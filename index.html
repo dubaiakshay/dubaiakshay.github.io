@@ -1,27 +1,36 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DUBAI AKSHAY</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DUBAI AKSHAY™</title>
 <style>
-body{background:#0a1220;color:white;font-family:Arial;text-align:center;margin:0;padding:20px}
-.card{background:#122033;border-radius:25px;padding:25px;max-width:400px;margin:auto}
-.yellow{background:#eaff00;color:black;font-weight:bold;padding:12px;border-radius:10px;font-size:14px}
-.btn{display:block;background:#8b2a00;color:white;font-weight:bold;font-size:22px;padding:18px;border-radius:15px;border:3px solid white;text-decoration:none;margin-top:20px}
-.small{color:#8a9ab0;font-size:13px;margin-top:20px;line-height:1.5}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0a0a0a;color:white;text-align:center;overflow-x:hidden}
+.top{background:#ffcc00;color:black;font-weight:900;padding:10px;font-size:14px;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:0.6}}
+.main{padding:30px 20px}
+h1{font-size:48px;font-weight:900;line-height:1}
+h1 span{color:#ffcc00;text-shadow:0 0 20px #ffcc00;animation:glow 1.5s infinite alternate}
+@keyframes glow{from{text-shadow:0 0 10px #ffcc00}to{text-shadow:0 0 30px #ffcc00,0 0 50px #ffcc00}}
+.badge{background:#1a1a1a;border:1px solid #ffcc00;display:inline-block;padding:8px 18px;border-radius:20px;margin:15px 0;animation:float 2s infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.card{background:#151515;border-radius:20px;padding:20px;margin:20px auto;max-width:400px;border:1px solid #333}
+.timer{color:#ff4444;font-size:22px;font-weight:900;margin:10px 0}
+.btn{display:block;background:linear-gradient(45deg,#ffcc00,#ff9900);color:black;font-size:22px;font-weight:900;padding:18px;border-radius:50px;text-decoration:none;margin:20px 0;position:relative;overflow:hidden;animation:pulse 1.2s infinite;box-shadow:0 0 30px #ffcc00}
+@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.05)}100%{transform:scale(1)}}
+.btn:after{content:'';position:absolute;top:0;left:-100%;width:50%;height:100%;background:rgba(255,255,255,0.6);transform:skewX(-20deg);animation:shine 2s infinite}
+@keyframes shine{to{left:150%}}
+.small{font-size:12px;color:#aaa;margin-top:10px}
 </style>
 </head>
 <body>
+<div class="top">🔥 100% FREE JOINING - LIMITED SEATS 🔥</div>
+<div class="main">
+<h1>DUBAI<br><span>AKSHAY™</span></h1>
+<div class="badge">✅ 98% ACCURATE ANALYSIS</div>
 <div class="card">
-<h1>DUBAI AKSHAY™</h1>
-<div class="yellow">Accurate analysis • Match Update • Right Prediction</div>
-<p>FREE JOINING ENDS IN <span id="t" style="color:#00ff88">10s</span></p>
-<a class="btn" href="https://t.me/+7pBs8CdRvxpiNmFl">JOIN TELEGRAM FOR NEW UPDATE ✈️</a>
-<p class="small">Disclaimer: This channel shares cricket updates, analysis, and general information for fans. It does not promote betting or gambling. No outcomes are guaranteed. Please verify independently and act responsibly.</p>
-<p><b>Ads by <u style="color:#4da6ff">Dubai Akshay</u></b></p>
-</div>
-<script>
-let s=10; setInterval(()=>{s--; if(s<0)s=10; document.getElementById('t').innerText=s+'s'},1000);
-</script>
-</body>
-</html>
+<h2>🎯 TODAY'S VIP TIPS READY HAI</h2>
+<p style="margin:10px 0;color:#ccc">Daily Accurate Tips • Fast Update • Full Support</p>
+<div class="timer">⏰ FREE JOINING ENDS IN <span id="t">05:00</span></div>
+<a class="btn" href="https://t.me
