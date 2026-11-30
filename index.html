@@ -1,36 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DUBAI AKSHAY™</title>
+<title>Dasu Community - Rishabh Tiwari</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#0a0a0a;color:white;text-align:center;overflow-x:hidden}
-.top{background:#ffcc00;color:black;font-weight:900;padding:10px;font-size:14px;animation:blink 1s infinite}
-@keyframes blink{50%{opacity:0.6}}
-.main{padding:30px 20px}
-h1{font-size:48px;font-weight:900;line-height:1}
-h1 span{color:#ffcc00;text-shadow:0 0 20px #ffcc00;animation:glow 1.5s infinite alternate}
-@keyframes glow{from{text-shadow:0 0 10px #ffcc00}to{text-shadow:0 0 30px #ffcc00,0 0 50px #ffcc00}}
-.badge{background:#1a1a1a;border:1px solid #ffcc00;display:inline-block;padding:8px 18px;border-radius:20px;margin:15px 0;animation:float 2s infinite}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-.card{background:#151515;border-radius:20px;padding:20px;margin:20px auto;max-width:400px;border:1px solid #333}
-.timer{color:#ff4444;font-size:22px;font-weight:900;margin:10px 0}
-.btn{display:block;background:linear-gradient(45deg,#ffcc00,#ff9900);color:black;font-size:22px;font-weight:900;padding:18px;border-radius:50px;text-decoration:none;margin:20px 0;position:relative;overflow:hidden;animation:pulse 1.2s infinite;box-shadow:0 0 30px #ffcc00}
-@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.05)}100%{transform:scale(1)}}
-.btn:after{content:'';position:absolute;top:0;left:-100%;width:50%;height:100%;background:rgba(255,255,255,0.6);transform:skewX(-20deg);animation:shine 2s infinite}
-@keyframes shine{to{left:150%}}
-.small{font-size:12px;color:#aaa;margin-top:10px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#fff;font-family:Arial,sans-serif;padding:15px;text-align:center}
+.top{font-size:13px;color:#aaa;margin-bottom:10px}
+.card{background:#0f0f0f;border:2px solid #FFD700;border-radius:25px;padding:25px 18px;max-width:420px;margin:0 auto;box-shadow:0 0 35px #FFD700}
+.logo{width:100px;height:100px;border-radius:50%;border:3px solid #FFD700;object-fit:cover}
+h1{color:#FFD700;font-size:28px;margin-top:12px;line-height:1.2}
+.by{color:#bbb;font-size:15px;margin:6px 0 15px}
+.box{background:#1a1a1a;border:1px solid #333;border-radius:15px;padding:15px;margin:15px 0;text-align:left}
+.box p{font-size:15px;margin:8px 0;color:#eee}
+.timer{background:#2a0000;border:1px solid red;border-radius:12px;padding:12px;font-size:19px;font-weight:bold;color:#fff;margin:15px 0}
+.timer span{color:#ff4444;font-size:22px}
+.btn{display:block;background:linear-gradient(90deg,#FFD700,#FF8C00);color:#000 !important;font-size:22px;font-weight:900;text-decoration:none;padding:17px 10px;border-radius:50px;margin:18px 0;box-shadow:0 0 25px #FFD700;animation:jump 1s infinite}
+@keyframes jump{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.free{color:#00ff88;font-weight:bold;font-size:14px}
+.small{font-size:12px;color:#888;margin-top:10px;line-height:1.5}
 </style>
 </head>
 <body>
-<div class="top">🔥 100% FREE JOINING - LIMITED SEATS 🔥</div>
-<div class="main">
-<h1>DUBAI<br><span>AKSHAY™</span></h1>
-<div class="badge">✅ 98% ACCURATE ANALYSIS</div>
+<div class="top">⭐ TRUSTED BY 5000+ TRADERS ⭐</div>
 <div class="card">
-<h2>🎯 TODAY'S VIP TIPS READY HAI</h2>
-<p style="margin:10px 0;color:#ccc">Daily Accurate Tips • Fast Update • Full Support</p>
-<div class="timer">⏰ FREE JOINING ENDS IN <span id="t">05:00</span></div>
-<a class="btn" href="https://t.me
+<img class="logo" src="https://i.ibb.co/6b8Q8zY/logo.png" alt="Dasu">
+<h1>🔥 DASU COMMUNITY 🔥</h1>
+<div class="by">By Rishabh Tiwari</div>
+<div class="box">
+<p>✅ Daily Free Signals</p>
+<p>✅ Live Trading Support</p>
+<p>✅ Beginner To Pro Guidance</p>
+<p>✅ 100% Free Joining</p>
+</div>
+<div class="timer">⏰ FREE JOINING ENDS IN<br><span id="t">01:00</span></div>
+<a class="btn" href="https://t.me/+7pBs8CdRvxpiNmFl">🚀 JOIN TELEGRAM NOW 🚀</a>
+<div class="free">⚡ 100% FREE • NO HIDDEN CHARGES</div>
+<div class="small">Seats Limited Hai Bhai, Jaldi Join Karo<br>© Dasu Community 2026</div>
+</div>
+<script>
+let s=60;
+setInterval(function(){
+let m=Math.floor(s/60);
+let sec=s%60;
+document.getElementById("t").innerText=(m<10?"0"+m:m)+":"+(sec<10?"0"+sec:sec);
+if(s>0) s--;
+},1000);
+</script>
+</body>
+</html>
